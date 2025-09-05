@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo jQuery - Clique e Mudar Texto</title>
+    <!-- Importante: biblioteca jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <button id="meuBotao">Clique aqui</button>
+    <p id="texto">Olá!</p>
+
+    <script>
+        $(document).ready(function() {
+            $("#meuBotao").click(function() {
+                $("#texto").text("Você clicou no botão!");
+            });
+        });
+    </script>
+</body>
+</html>
+
+                        
+                

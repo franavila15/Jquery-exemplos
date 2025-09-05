@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo jQuery – Slide</title>
+  <!-- Importa a biblioteca jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    #caixa {
+      width: 200px;
+      height: 100px;
+      background-color: blue;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+    }
+  </style>
+</head>
+<body>
+  <button id="slideUp">Slide Up</button>
+  <button id="slideDown">Slide Down</button>
+  <div id="caixa">Caixa Azul</div>
+
+  <script>
+    $(document).ready(function() {
+      $("#slideUp").click(function() {
+        $("#caixa").slideUp(); // Esconde a div com animação
+      });
+
+      $("#slideDown").click(function() {
+        $("#caixa").slideDown(); // Mostra a div com animação
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+            
+    

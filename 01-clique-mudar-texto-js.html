@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo JS Puro - Clique e Mudar Texto</title>
+</head>
+<body>
+    <button id="meuBotao">Clique aqui</button>
+    <p id="texto">olá!</p>
+
+    <script>
+        document.getElementById("meuBotao").addEventListener("click", function() {
+            document.getElementById("texto").textContent = "Você clicou no botão!";
+        });
+    </script>
+</body>
+</html>

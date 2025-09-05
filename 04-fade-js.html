@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo JS Puro - Fade</title>
+    <style>
+        #caixa {
+            width: 200px;
+            height: 100px;
+            background-color: blue;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            transition: opacity 1s;
+        }
+    </style>
+</head>
+<body>
+    <button id="fadeOut">Fade OUT</button>
+    <button id="fadeIn">Fade IN</button>
+
+    <div id="caixa">Caixa Azul</div>
+
+    <script>
+        document.getElementById("fadeOut").addEventListener("click", function() {
+            document.getElementById("caixa").style.opacity = "0";
+        });
+
+        document.getElementById("fadeIn").addEventListener("click", function() {
+            document.getElementById("caixa").style.opacity = "1";
+        });
+    </script>
+</body>
+</html>
+
+
+         
+            
+
+         

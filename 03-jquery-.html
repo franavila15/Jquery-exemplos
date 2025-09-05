@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo jQuery - Esconder e Mostrar</title>
+    <!-- Importando jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <button id="esconder">Esconder</button>
+    <button id="mostrar">Mostrar</button>
+    <button id="toggle">Alternar</button>
+    
+    <p id="texto">Este texto pode ser escondido e mostrado!</p>
+    
+    <script>
+        $(document).ready(function() {
+            $("#esconder").click(function() {
+                $("#texto").hide();
+            });
+
+            $("#mostrar").click(function() {
+                $("#texto").show();
+            });
+
+            $("#toggle").click(function() {
+                $("#texto").toggle();
+            });
+        });
+    </script>
+</body>
+</html>

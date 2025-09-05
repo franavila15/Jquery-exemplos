@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo JS Puro - Slide</title>
+    <style>
+        #caixa {
+            width: 200px;
+            height: 100px;
+            background-color: blue;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            transition: opacity 1s;
+            overflow: hidder;
+        }
+    </style>
+</head>
+<body>
+    <button id="slideUp">slide Up</button>
+    <button id="slideDown">Slide Down</button>
+    <div id="caixa">caixa verde</div>
+
+    <script>
+        document.getElementById("slideUp").addEventListener("click", function(){
+            document.getElementById("caixa").style.height = "0px"
+        });
+
+        document.getElementById("slideDown").addEventListener("click", function(){
+            document.getElementById("caixa").style.height = "100px";
+        });
+        </script>
+        </body>
+        </html>
+    l

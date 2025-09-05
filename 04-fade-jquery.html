@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo jQuery - Fade</title>
+    <!-- Importando jQuery corretamente -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        #caixa {
+            width: 200px;
+            height: 100px;
+            background-color: blue;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <button id="fadeOut">Fade OUT</button>
+    <button id="fadeIn">Fade IN</button>
+    <button id="fadeToggle">Fade Toggle</button>
+
+    <div id="caixa">Caixa Azul</div>
+
+    <script>
+        $(document).ready(function() {
+            $("#fadeOut").click(function() {
+                $("#caixa").fadeOut(1000); // 1000ms = 1s
+            });
+
+            $("#fadeIn").click(function() {
+                $("#caixa").fadeIn(1000);
+            });
+
+            $("#fadeToggle").click(function() {
+                $("#caixa").fadeIN(1000);
+            });
+        });
+    </script>
+</body>
+</html>
+
